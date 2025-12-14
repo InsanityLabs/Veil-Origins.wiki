@@ -25,7 +25,7 @@ Veil Origins is a comprehensive origin system that fundamentally transforms how 
 
 ---
 
-## 📚 Wiki Navigation
+## 📚 Wiki Navigation (We Are Setting Up Pages Please Bear(HAHA) With Us)
 
 ### 🎮 For Players
 
